@@ -1,0 +1,173 @@
+ohjust/IPTV:1.m3u - 副本.txt
+#EXTINF:-1, Now beIN SPORTS 1
+https://douyincdn-6mirror-aliyuncs.52520.xyz/histar.php?key=fce50d20c5069eb773c70dc18d3b49e3&id=now-bein-sports1
+#EXTINF:-1, Now beIN SPORTS 2
+https://douyincdn-6mirror-aliyuncs.52520.xyz/histar.php?key=fce50d20c5069eb773c70dc18d3b49e3&id=now-bein-sports2
+
+muqtda/m3u:m3u.txt
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS News" tvg-logo="http://173.249.36.238:25461/images/d7e47dfa2fef471cce436e6c782d4806.png" group-title="BEIN SPORTS  [FREE SERVER]",beIN SPORTS News
+http://173.249.36.238:25461/849431279/freeiptvgen/19957450.ts
+http://173.249.36.238:25461/849431279/freeiptvgen/19957474.ts
+#EXTINF:-1 tvg-id="BSP2ANZ" tvg-name="BEIN SPORTS 2 sd" tvg-logo="http://173.249.36.238:25461/images/02cc32a73fa3cd9c58f606c860485665.png" group-title="BEIN SPORTS  [FREE SERVER]",BEIN SPORTS 2 sd
+http://173.249.36.238:25461/849431279/freeiptvgen/19957475.ts
+
+AlbertAnimates/AlbTV:m3u.txt
+#EXTINF:-1 group-title="Rutube (VPN)",TVS Classic Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9f28acb802549828d3ce7fbd8ecc17d3/index.m3u8?s=tZSZmJMIvI5sDXeWbUkwFg&e=2093649496&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",beIN SPORTS XTRA Español
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=m0wZybQIRIzO5KRm4gLXZg&e=2093649496&scheme=https
+#EXTINF:-1 group-title="Rutube (VPN)",Волейбол
+
+rogerio957/jj:m3u.txt
+http://4k.dragonprox.live:8080/MYSLwbpJfB/WMd2PAF8Qw/93676
+#EXTINF:0 tvg-country="UN" tvg-logo="" group-title="Sport",Bein Sports 2 FR
+http://93.152.174.144:4000/play/bein2fr/index.m3u8
+http://rctv.tech:80/EbhTbZp8Zudg/kQyPeRtp2jRM/1044434
+#EXTINF:0 tvg-country="UN" tvg-logo="" group-title="Sport",bein : beIN SPORTS 3 HD en VIP
+http://www.tvxclnt.com:8080/tretvx2022/QP3J8nmeTvIZp82J/27406
+
+karepech/bakul:laporan_channel_m3u.txt
+beIN Sports 2 ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+  beIN Sports 3 ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+  Sportstar ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+Premier Sports 2 🇵🇭 ➡️ [ADA] (Cocok dengan: Premier Sports 2 [UK])
+  BEIN SPORTS MAX 5 🇫🇷 ➡️ [ADA] (Cocok dengan: beIN Sports Max 5 [FR])
+  BEIN SPORTS MAX 8 🇫🇷 ➡️ [ADA] (Cocok dengan: beIN Sports Max 8 [FR])
+
+salihakln04/film-dizi-arsiv:Dünya Kupası 4K - TRT (1440p).m3u.txt
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465809
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="FIFA World Cup 2026 4K",AR- beIN SPORTS 4K HDRᵁᴴᴰ
+http://wx78.vpn-cloud.icu:8080/p3v23bcwj2/j9iyghyczo/1950411
+#EXTINF:-1 group-title="FIFA World Cup 2026",beIN SPORTS MAX 1
+http://802017341873.plus-26.com/w4gzmeoiw6/kyul5gyvkp/1944357
+
+salihakln04/film-dizi-arsiv:KekikAkademi.m3u.txt
+#EXTINF:-1 tvg-name="beIN SPORTS 2" tvg-language="Turkish" tvg-country="TR" tvg-id="Spor_beINSPORTS2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7uv6x71628799003.png" group-title="SporYedek",beIN SPORTS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
+#EXTINF:-1 tvg-name="beIN SPORTS Haber" tvg-language="Turkish" tvg-country="TR" tvg-id="Spor_beINSPORTSHaber" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/bein-sports-haber-logo.jpg.webp" group-title="Spor",beIN SPORTS Haber
+https://canlitvulusal3.xyz/live/beinsportshaber/index.m3u8
+
+xecoici/HK:CIPTV.m3u.txt
+http://vca.easy747.com:80/live/donad220/8U01MGV/1441959.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jv1rzXV.png",beIN SPORTS 4K³
+https://raw.githubusercontent.com/tuhin0408/OopsTv/refs/heads/main/s3/2095904.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rtzyBxp.png",beIN SPORTS MAX 3¹
+http://vca.easy747.com:80/live/donad220/8U01MGV/914474.m3u8
+
+imranemon1/emon:tv_channels_mitu.m3u.txt
+http://tv.mototvlive.net:8880/live/mitu/72862534/4690.m3u8
+#EXTINF:-1,SKY SPORTS PREMIER LEAUGE HD
+http://tv.mototvlive.net:8880/live/mitu/72862534/4692.m3u8
+#EXTINF:-1,BEIN SPORTS 1 HD ENG
+http://tv.mototvlive.net:8880/live/mitu/72862534/2310.m3u8
+#EXTINF:-1,BEIN SPORTS 2 HD ENG
+http://tv.mototvlive.net:8880/live/mitu/72862534/2312.m3u8
+
+Babinsastar/tv-babinsa:#EXTM3U.txt
+#KODIPROP:inputstream.adaptive.license_key=3ae6a430c1b8420ea280e317143d8d3a:142473ee925db0db0083c74a178c8298
+#EXTINF:-1 tvg-id="beInSports1.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_bein_sports_1.png" group-title="Sport", beIN Sports 1 Indonesia
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+#KODIPROP:inputstream.adaptive.license_key=3d756d566ca94e6499518ffb1474d5d0:dbe4ad6803e74739b8f954d23cc58e7b
+#EXTINF:-1 tvg-id="beInSports2.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_bein_sports_2.png" group-title="Sport", beIN Sports 2 Indonesia
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+
+Mahmoudsami11095/Iptv:iptv-m3u-24-09-2022(th4web.com.txt
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/111600
+#EXTINF:-1,beIN Sports 1 PREMIUM HD AR
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/111596
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/111635
+#EXTINF:-1,beIN Sports 5 HD AR
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/111631
+
+SunYanfa/Bookshelf:Bookshelf.Server/Uploads/m3u8 - 副本.txt
+BBC Home 英国：https://d1wxiaxdr51kqy.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-perrpizm3ap26-prod/playlist.m3u8
+BBC Travel 德语：https://i.mjh.nz/SamsungTVPlus/DEBA1000009TT.m3u8
+BBC TWO 英国：http://41.205.93.154/BBCTWO/index.m3u8
+beIN Sports 1 卡塔尔：https://ctrl.laotv.la/live/Bsport1/index.m3u8
+beIN Sports XTRA 卡塔尔：https://lnc-bein.tubi.video/playlist.m3u8
+beIN Sports XTRA 卡塔尔：https://i.mjh.nz/SamsungTVPlus/CABA8000043F.m3u8
+BET 美国：http://170.254.18.106/BET/index.m3u8
+
+teba-afk/bubu:SGTV-test.m3u.txt
+#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png" group-title="Sports" tvg-id="beINSports" tvg-name="beINSports", beIN Sports HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="Sports" tvg-id="beINSports2" tvg-name="beINSports2", beIN Sports 2 HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+
+teba-afk/bubu:SGTV-test2.m3u.txt
+#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png" group-title="Sports" tvg-id="beINSports" tvg-name="beINSports", beIN Sports HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTINF:-1 tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="Sports" tvg-id="beINSports2" tvg-name="beINSports2", beIN Sports 2 HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+salihakln04/film-dizi-arsiv:KekikAkademi.m3u.txt
+#EXTVLCOPT:http-referrer=https://trgoals1414.xyz/
+https://one.04bf112a615942b1.sbs/yayinsms2.m3u8
+
+#EXTINF:-1 tvg-name="S SPORT" tvg-language="Turkish" tvg-country="TR" tvg-id="Spor_SSPORT" tvg-logo="https://itv224226.tmp.tivibu.com.tr:6430/images/poster/20230302923239.png" group-title="Spor",S SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
+#EXTVLCOPT:http-referrer=https://trgoals1414.xyz/
+https://one.04bf112a615942b1.sbs/yayinss.m3u8
+
+karepech/bakul:laporan_channel_m3u.txt
+CBS Champions ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+  CBS Sports HQ ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+  SPOTV NOW ➡️ [TIDAK] (EPG cocok, tapi jadwal kosong/dihapus filter)
+JOJ SPORT 2 🇸🇰 ➡️ [ADA] (Cocok dengan: JOJ Sport [CZ])
+  RTVS SPORT 🇸🇰 ➡️ [ADA] (Cocok dengan: TVS)
+  Sportsnet 360 ➡️ [ADA] (Cocok dengan: Sportsnet 360 HD)
+
+xecoici/HK:CIPTV.m3u.txt
+http://vca.easy747.com:80/donad220/8U01MGV/1281084
+#EXTINF:-1 tvg-id="" tvg-name="VIP - V SPORT 4K" tvg-logo="https://go4.pw/VIP/4k_ultra.png" group-title="VIP | 4K ULTRA HD",VIP - V SPORT 4K
+http://vca.easy747.com:80/donad220/8U01MGV/1281078
+#EXTINF:-1 tvg-id="5sport4k.il" tvg-name="VIP - YES SPORT 5 4K" tvg-logo="https://go4.pw/VIP/4k_ultra.png" group-title="VIP | 4K ULTRA HD",VIP - YES SPORT 5 4K
+http://vca.easy747.com:80/donad220/8U01MGV/1287087
+#EXTINF:-1 tvg-id="" tvg-name="##### 4K GENERAL CHANNELS #####" tvg-logo="https://go4.pw/VIP/VIP_logo.png" group-title="VIP | 4K ULTRA HD",##### 4K GENERAL CHANNELS #####
+http://vca.easy747.com:80/donad220/8U01MGV/1299327
+
+rogerio957/jj:m3u.txt
+https://eyeonesports.com/ES2RA-628g.m3u8
+#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/OFO86K5.jpg" group-title="Sport",TVS Sports (960p)
+https://rpn1.bozztv.com/36bay2/gusa-tvssports/index.m3u8
+http://4k.dragonprox.live:8080/MYSLwbpJfB/WMd2PAF8Qw/51793
+#EXTINF:0 tvg-country="UN" tvg-logo="" group-title="Sport",CBS Sports Network USA
+https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/cbs.sports.network.usa.us.m3u8
+
+alissonlucas02/IPTV:listam3u.txt
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/logo-allsports.png" group-title="⚽️Esportes", All Sports
+https://5cf4a2c2512a2.streamlock.net/dgrau/dgrau/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/rsnewssports.png" group-title="⚽️Esportes", RS NEWS SPORTS TV
+https://59f1cbe63db89.streamlock.net:1443/rsnewssports/_definst_/rsnewssports/chunklist_w983559002.m3u8
+
+##🌎Variedades
+
+imranemon1/emon:tv_channels_mitu.m3u.txt
+http://tv.mototvlive.net:8880/live/mitu/72862534/18663.m3u8
+#EXTINF:-1,The First
+http://tv.mototvlive.net:8880/live/mitu/72862534/18664.m3u8
+#EXTINF:-1,CBS Sports HQ
+http://tv.mototvlive.net:8880/live/mitu/72862534/18665.m3u8
+#EXTINF:-1,FOX Sports
+http://tv.mototvlive.net:8880/live/mitu/72862534/18666.m3u8
+
+SunYanfa/Bookshelf:Bookshelf.Server/Uploads/m3u8 - 副本.txt
+CBS News 美国：http://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master_7.m3u8
+CBS News 美国：https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+CBS Mixible (ET)：https://dai.google.com/linear/hls/event/xrVrJYTmTfitfXBQfeZByQ/master.m3u8
+CBS Sports：https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8
+CGTN 英语 https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+CGTN 英语 https://live.cgtn.com/1000/prog_index.m3u8
+CGTN 法语 https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
+
+Mahmoudsami11095/Iptv:iptv-m3u-24-09-2022(th4web.com.txt
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/37955
+#EXTINF:-1,Time Sports FHD AR
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/37956
+#EXTINF:-1,YAS Sports FHD AE
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/19447
+#EXTINF:-1,Zamalek Sports AR
+http://clientsportals.com:80/eSN1tfXB/f6QW2ugz/61235
