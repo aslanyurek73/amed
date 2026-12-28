@@ -1,9 +1,6 @@
 import urllib.request, concurrent.futures
 
-kaynaklar = [
-    "https://raw.githubusercontent.com/aslanyurek73/AMD/main/tek_liste.m3u",
-    "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Canli/main/tr.m3u"
-]
+kaynaklar = ['https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Canli/main/tr.m3u', 'https://raw.githubusercontent.com/eakcabag/canli-tv/main/paket.m3u', 'https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/main/spqr.m3u']
 
 with open("liste.m3u", encoding="utf-8") as f:
     mevcut = [l.strip() for l in f if l.strip()]
