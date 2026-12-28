@@ -34,6 +34,7 @@ for url in kaynaklar:
     except Exception as e:
         print("Kaynak hatasi:", url, e)
 yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA"]
+yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA"]
 filtreli = []
 for c in chs:
     u = c[0].upper().replace("Ç", "C").replace("Ç", "C").replace("İ", "I").replace("Ü", "U").replace("Ü", "U").replace("Ö", "O").replace("ö", "O").replace("Ş", "S").replace("ş", "S")
@@ -45,8 +46,8 @@ for c in chs:
 def chk(c):
     try:
         req = urllib.request.Request(c[-1], headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=3) as r
-            return c if r.status == 200 else None
+        with urllib.request.urlopen(req, timeout=3) as resp:
+            return c if resp.status == 200 else None
     except: return None
 with concurrent.futures.ThreadPoolExecutor(50) as ex:
     act = [r for r in ex.map(chk, filtreli) if r]
