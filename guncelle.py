@@ -10,7 +10,7 @@ for l in mevcut:
     elif l.startswith("#EXTVLCOPT") and p: p.append(l)
     elif l.startswith("http"):
         u = p[0].upper().replace("İ", "I")
-        if p and ("BI KANAL" in u or "FILISTIN" in u):
+        if p and ("FILISTIN" in u):
             chs.append(p + [l])
             seen.add(l)
         p = []
@@ -30,12 +30,12 @@ for url in kaynaklar:
                 p = []
     except Exception as e:
         print("Kaynak hatasi:", url, e)
-yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA"]
-yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA"]
+yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA", "BI KANAL", "BIKANAL"]
+yasak = ["BRIC", "SATRANC", "REAL MADRID", "NBA", "FBTV", "FB TV", "SINEMA", "MOVIE", "TJK", "TAY TV", "HABER", "NTV", "CNN", "DIYANET", "BELGESEL", "COCUK", "MUZIK", "GERMANY", "RUSYA", "BI KANAL", "BIKANAL"]
 filtreli = []
 for c in chs:
     u = c[0].upper().replace("Ç", "C").replace("Ç", "C").replace("İ", "I").replace("Ü", "U").replace("Ü", "U").replace("Ö", "O").replace("ö", "O").replace("Ş", "S").replace("ş", "S")
-    if any(k in u for k in ["BI KANAL", "FILISTIN"]):
+    if any(k in u for k in ["FILISTIN"]):
         filtreli.append(c)
         continue
     if any(y in u for y in yasak): continue
