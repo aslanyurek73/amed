@@ -1,8 +1,8 @@
-name: Otomatik M3U Guncelleme
+name: Otomatik M3U G]ncelleme
 
 on:
   schedule:
-    - cron: '0 12,17 * * *'
+    - cron: '0 15-19 * * 5,6,0'
   workflow_dispatch:
 
 permissions:
@@ -26,6 +26,6 @@ jobs:
       - name: Degisiklikleri Kaydet
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add liste.m3u
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik liste guncellemesi" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Hafta sonu otomatik liste guncellemesi" && git push)
