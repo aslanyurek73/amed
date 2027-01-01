@@ -71,70 +71,28 @@ http://hdlocal.de:8080/maveniptv.tv/e8yvmG8um2yhhgsjhgdd22/10164
 http://176.65.153.35:6001/play/a01x/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/krwgu8g.png" group-title="WEB SPOR KANALI",TRT SPOR
 http://92.5.166.217:8087/trtspor
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" group-title=" S SPORTS",S SPORT 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=712&extension=ts&play_token=7rAaz1UJiX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" group-title=" S SPORTS",S SPORT 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=711&extension=ts&play_token=ROKTmEEyZj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=713&extension=ts&play_token=QWIXpgpYhS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18631&extension=ts&play_token=B2l3zE1IqA
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Eurosport.png" group-title=" S SPORTS",EUROSPORT 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=708&extension=ts&play_token=9HxnbsQNIJ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Eurosport.png" group-title=" S SPORTS",EUROSPORT 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=707&extension=ts&play_token=2mg4QJgGT9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/fightbox.png" group-title=" S SPORTS",FIGHTBOX
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18635&extension=ts&play_token=levR4wQnbM
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" group-title=" S SPORTS",S SPORT 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=703&extension=ts&play_token=900Y3TbJxg
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" group-title=" S SPORTS",S SPORT 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18638&extension=ts&play_token=Ww38qH3LB4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=704&extension=ts&play_token=68aVRWGwsQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18640&extension=ts&play_token=FyZggTEunT
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Eurosport.png" group-title=" S SPORTS",EUROSPORT 1
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=700&extension=ts&play_token=9pWTxQiQVT
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Eurosport.png" group-title=" S SPORTS",EUROSPORT 2
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=699&extension=ts&play_token=iLrHXcmvEN
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ SPOR/ SPOR.png" group-title=" SPOR",HT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1245942&extension=ts&play_token=Zo53i3J9qC
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_logo.png" group-title=" SPOR",TRT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=709&extension=ts&play_token=AN3cSmXfyI
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.png" group-title=" SPOR",TRT SPOR YILDIZ
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18644&extension=ts&play_token=6fextF0Ovq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Trt3_spor.png" group-title=" SPOR",TRT 3 SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=615829&extension=ts&play_token=s24XJvprQX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRASPOR.png" group-title=" SPOR",A SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=710&extension=ts&play_token=oaWDTNLbEj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ SPOR/ SPOR.png" group-title=" SPOR",HT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1245940&extension=ts&play_token=qebqaIhlw2
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_logo.png" group-title=" SPOR",TRT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=701&extension=ts&play_token=otMelKJIPh
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.png" group-title=" SPOR",TRT SPOR YILDIZ
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18645&extension=ts&play_token=hg6kFiym3N
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRASPOR.png" group-title=" SPOR",A SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=702&extension=ts&play_token=CmHPqiusmm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ SPOR/ SPOR.png" group-title=" SPOR",HT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1245941&extension=ts&play_token=uuZgxxbnDG
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_logo.png" group-title=" SPOR",TRT SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=615826&extension=ts&play_token=NKaM9BVBIs
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.png" group-title=" SPOR",TRT SPOR YILDIZ
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=615827&extension=ts&play_token=xGWV8Z6zFD
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRASPOR.png" group-title=" SPOR",A SPOR
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=615828&extension=ts&play_token=B4wXrecpVY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/fenerbahce.png" group-title=" SPOR",FENERBACHE TV
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=695&extension=ts&play_token=oQ5oB3yW9U
-#EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD",TRT SPOR YILDIZ
-https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="LocalNow_beINSPORTSXTRA" tvg-logo="https://f9q4g5j6.ssl.hwcdn.net/626c3b244f859656ba284f02" ,BEIN SPORTS XTRA
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr@SD",TRT SPOR YILDIZ
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="A.SPOR.HD.tr" tvg-logo="https://i.ibb.co/20TJ9fJW/logo.png" group-title="Spor",A SPOR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 #EXTINF:-1 tvg-id="HTSpor.tr" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="Spor",HT SPOR
 https://ciner-live.ercdn.net/htspor/htspor.m3u8
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS
-https://one.mariuannastluisborg.autos/hls/bs1/index.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Ssport.png" group-title=" S SPORTS",S SPORT 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=712&extension=ts&play_token=7rAaz1UJiX
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=713&extension=ts&play_token=QWIXpgpYhS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sporsmart.png" group-title=" S SPORTS",SPOR SMART 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18631&extension=ts&play_token=B2l3zE1IqA
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/ SPOR/ SPOR.png" group-title=" SPOR",HT SPOR
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1245942&extension=ts&play_token=Zo53i3J9qC
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.png" group-title=" SPOR",TRT SPOR YILDIZ
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=18644&extension=ts&play_token=6fextF0Ovq
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_logo.png" group-title=" SPOR",TRT SPOR
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=701&extension=ts&play_token=otMelKJIPh
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.png" group-title=" SPOR",TRT SPOR YILDIZ
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=615827&extension=ts&play_token=xGWV8Z6zFD
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="SPOR KANALI" ,BEIN SPORTS FEED2
 http://hdlocal.de:8080/live/group-sky.ddns.net22/sH6JbvQNHVVD/10042.ts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NYeAXXj.png" group-title="SPOR KANALI",A SPOR
@@ -143,34 +101,8 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 http://92.5.166.217:8087/bs1kutu
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/95fovn8.png" group-title="WEB SPOR KANALI" ,WEB JUSTINSPORTS
 http://92.5.166.217:8087/beins1sd
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD*" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141359
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141361
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 SD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="TR | SPORT VIP",BEIN SPORTS 1
-http://31.43.191.125:8080/restream/restream/141357
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 2 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports2.png" group-title="TR | SPORT VIP",BEIN SPORTS 2
-http://31.43.191.125:8080/restream/restream/141363
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 3 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports3.png" group-title="TR | SPORT VIP",BEIN SPORTS 3
-http://31.43.191.125:8080/restream/restream/141364
-#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 3 HD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports3.png" group-title="TR | SPORT VIP",BEIN SPORTS 3
-http://31.43.191.125:8080/restream/restream/141365
-#EXTINF:-1 tvg-id="" tvg-name="TR: EUROSPORT 1 HD" tvg-logo="" group-title="TR | SPORT VIP",EUROSPORT 1
-http://31.43.191.125:8080/restream/restream/141378
-#EXTINF:-1 tvg-id="" tvg-name="TR: EUROSPORT 2 HD" tvg-logo="" group-title="TR | SPORT VIP",EUROSPORT 2
-http://31.43.191.125:8080/restream/restream/141379
-#EXTINF:-1 tvg-id="" tvg-name="TR: HT SPOR HD" tvg-logo="" group-title="TR | SPORT VIP",HT SPOR
-http://31.43.191.125:8080/restream/restream/141397
-#EXTINF:-1 tvg-id="" tvg-name="TR: S SPORT 2 HD" tvg-logo="https://docdog.top/logo/countries/turkey/s-sport-2-tr.png" group-title="TR | SPORT VIP",S SPORT 2
-http://31.43.191.125:8080/restream/restream/141399
-#EXTINF:-1 tvg-id="" tvg-name="TR: S SPORT 2 HD" tvg-logo="https://docdog.top/logo/countries/turkey/s-sport-2-tr.png" group-title="TR | SPORT VIP",S SPORT 2
-http://31.43.191.125:8080/restream/restream/141400
-#EXTINF:-1 tvg-id="" tvg-name="TR: S SPORT FHD" tvg-logo="https://docdog.top/logo/countries/turkey/s-sport-tr.png" group-title="TR | SPORT VIP",S SPORT
-http://31.43.191.125:8080/restream/restream/141401
-#EXTINF:-1 tvg-id="" tvg-name="TR: S SPORT+3 MAC SAATI" tvg-logo="" group-title="TR | SPORT VIP",S SPORT 3 MAC SAATI
-http://31.43.191.125:8080/restream/restream/141415
-#EXTINF:-1 tvg-id="" tvg-name="TR: SMART SPORT HD" tvg-logo="" group-title="TR | SPORT VIP",SMART SPORT
-http://31.43.191.125:8080/restream/restream/141418
+#EXTINF:-1 tvg-id="" tvg-name="DE: DYN | SPORT 10" tvg-logo="https://docdog.top/logo/countries/de/DYN.png" group-title="DE | DYN SPORT",DE DYN SPORT 10
+http://31.43.191.125:8080/restream/restream/135074
 #EXTINF:-1 tvg-id="trtspor.tr" tvg-name="TRT SPOR HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_spor.png" group-title="ᴛʀ • SPOR",TRT SPOR
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/94891?output=ts
 #EXTINF:-1 tvg-id="trtspor.tr" tvg-name="TRT SPOR HD" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_spor.png" group-title="ᴛʀ • SPOR",TRT SPOR
@@ -179,12 +111,16 @@ http://solution01.com:8080/27TakDayi/AnhF84xD7C/94892?output=ts
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/152246?output=ts
 #EXTINF:-1 tvg-id="360.tr" tvg-name="TRT SPOR YILDIZ HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trtsporstar.png" group-title="ᴛʀ • SPOR",TRT SPOR YILDIZ
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/94893?output=ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TRT SPOR YILDIZ HD" tvg-logo="https://tvlogo.nl/files/ch/TR/trtsporstar.png" group-title="ᴛʀ • SPOR",TRT SPOR YILDIZ
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/151903?output=ts
 #EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HEVC" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/126525?output=ts
 #EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/94880?output=ts
 #EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HD" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/328902?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD+" tvg-logo="https://www.logolarimiz.com/europa/turkey/HT_SPOR.eno.png" group-title="ᴛʀ • SPOR",HT SPOR
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/621580?output=ts
 #EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/HT_SPOR.eno.png" group-title="ᴛʀ • SPOR",HT SPOR
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/621579?output=ts
 #EXTINF:-1 tvg-id="ssport.tr" tvg-name="S SPORT 1 HD" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 1
@@ -193,18 +129,22 @@ http://solution01.com:8080/27TakDayi/AnhF84xD7C/94872?output=ts
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/111086?output=ts
 #EXTINF:-1 tvg-id="ssport2.tr" tvg-name="S SPORT 2 HD" tvg-logo="https://tvlogo.nl/files/ch/TR/s_spor_2.png" group-title="ᴛʀ • SPOR",S SPORT 2
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/543717?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 1" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 1
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/94873?output=ts
+#EXTINF:-1 tvg-id="eurosport2.tr" tvg-name="S SPORT PLUS 2" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 2
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/94890?output=ts
 #EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 3" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 3
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/534025?output=ts
+#EXTINF:-1 tvg-id="ssport2.tr" tvg-name="S SPORT PLUS 4" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 4
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/94874?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 5" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 5
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/267419?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 6" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 6
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/1101822?output=ts
 #EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 7" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 7
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/1101821?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 9" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 9
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/1101819?output=ts
-#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 10" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 10
-http://solution01.com:8080/27TakDayi/AnhF84xD7C/1101818?output=ts
 #EXTINF:-1 tvg-id="eurosport1.tr" tvg-name="EUROSPORT 1 FHD" tvg-logo="https://i.ibb.co/m4TyCKy/image.png" group-title="ᴛʀ • SPOR",EUROSPORT 1
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/94889?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 3 SPOR (TBMM) HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_sopr3_tbmm.png" group-title="ᴛʀ • SPOR",TRT 3 SPOR
+http://solution01.com:8080/27TakDayi/AnhF84xD7C/111089?output=ts
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 4K" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports.png" group-title="ᴛʀ • b**N SPORTS +",BEIN
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/1105762?output=ts
 #EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
@@ -269,6 +209,100 @@ http://solution01.com:8080/27TakDayi/AnhF84xD7C/145828?output=ts
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/581423?output=ts
 #EXTINF:-1 tvg-id="" tvg-name="b**N SPORTS 5 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 5
 http://solution01.com:8080/27TakDayi/AnhF84xD7C/265531?output=ts
+#EXTINF:-1 tvg-id="trtspor.tr" tvg-name="TRT SPOR HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_spor.png" group-title="ᴛʀ • SPOR",TRT SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94891?output=ts
+#EXTINF:-1 tvg-id="trtspor.tr" tvg-name="TRT SPOR HD" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_spor.png" group-title="ᴛʀ • SPOR",TRT SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94892?output=ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TRT SPOR YILDIZ HEVC" tvg-logo="https://tvlogo.nl/files/ch/TR/trtsporstar.png" group-title="ᴛʀ • SPOR",TRT SPOR YILDIZ
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/152246?output=ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TRT SPOR YILDIZ HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trtsporstar.png" group-title="ᴛʀ • SPOR",TRT SPOR YILDIZ
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94893?output=ts
+#EXTINF:-1 tvg-id="360.tr" tvg-name="TRT SPOR YILDIZ HD" tvg-logo="https://tvlogo.nl/files/ch/TR/trtsporstar.png" group-title="ᴛʀ • SPOR",TRT SPOR YILDIZ
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/151903?output=ts
+#EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HEVC" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/126525?output=ts
+#EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94880?output=ts
+#EXTINF:-1 tvg-id="aspor.tr" tvg-name="A SPOR HD" tvg-logo="https://tvlogo.nl/files/ch/TR/a_spor.png" group-title="ᴛʀ • SPOR",A SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/328902?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD+" tvg-logo="https://www.logolarimiz.com/europa/turkey/HT_SPOR.eno.png" group-title="ᴛʀ • SPOR",HT SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/621580?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/HT_SPOR.eno.png" group-title="ᴛʀ • SPOR",HT SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/621579?output=ts
+#EXTINF:-1 tvg-id="ssport.tr" tvg-name="S SPORT 1 HD" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94872?output=ts
+#EXTINF:-1 tvg-id="ssport2.tr" tvg-name="S SPORT 2 HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/s_spor_2.png" group-title="ᴛʀ • SPOR",S SPORT 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/111086?output=ts
+#EXTINF:-1 tvg-id="ssport2.tr" tvg-name="S SPORT 2 HD" tvg-logo="https://tvlogo.nl/files/ch/TR/s_spor_2.png" group-title="ᴛʀ • SPOR",S SPORT 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/543717?output=ts
+#EXTINF:-1 tvg-id="eurosport2.tr" tvg-name="S SPORT PLUS 2" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94890?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 3" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/534025?output=ts
+#EXTINF:-1 tvg-id="ssport2.tr" tvg-name="S SPORT PLUS 4" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94874?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 5" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 5
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/267419?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 6" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 6
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1101822?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 7" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 7
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1101821?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 8" tvg-logo="https://tvlogo.nl/files/ch/TR/s_sport.png" group-title="ᴛʀ • SPOR",S SPORT 8
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1101820?output=ts
+#EXTINF:-1 tvg-id="eurosport1.tr" tvg-name="EUROSPORT 1 FHD" tvg-logo="https://i.ibb.co/m4TyCKy/image.png" group-title="ᴛʀ • SPOR",EUROSPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94889?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 3 SPOR (TBMM) HD+" tvg-logo="https://tvlogo.nl/files/ch/TR/trt_sopr3_tbmm.png" group-title="ᴛʀ • SPOR",TRT 3 SPOR
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/111089?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN 4K" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports.png" group-title="ᴛʀ • b**N SPORTS +",BEIN
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105762?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105083?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 RAW+" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108685?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105082?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="BEIN SPORT 1 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105081?output=ts
+#EXTINF:-1 tvg-id="beinsports2.tr" tvg-name="BEIN SPORT 2 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports2.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108695?output=ts
+#EXTINF:-1 tvg-id="beinsports2.tr" tvg-name="BEIN SPORT 2 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports2.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105080?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="BEIN SPORT 3 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108696?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="BEIN SPORT 3 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1105079?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="BEIN SPORT 3 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108697?output=ts
+#EXTINF:-1 tvg-id="beinsports4.tr" tvg-name="BEIN SPORT 4 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports4.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108698?output=ts
+#EXTINF:-1 tvg-id="beinsports4.tr" tvg-name="BEIN SPORT 4 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports4.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108699?output=ts
+#EXTINF:-1 tvg-id="beinsports5.tr" tvg-name="BEIN SPORT 5 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 5
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108700?output=ts
+#EXTINF:-1 tvg-id="beinsports5.tr" tvg-name="BEIN SPORT 5 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS +",BEIN SPORT 5
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/1108701?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="b**N SPORTS 1 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94905?output=ts
+#EXTINF:-1 tvg-id="beinsports1.tr" tvg-name="b**N SPORTS 1 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports1.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 1
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94907?output=ts
+#EXTINF:-1 tvg-id="beinsports2.tr" tvg-name="b**N SPORTS 2 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports2.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 2
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94925?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="b**N SPORTS 3 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94928?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="b**N SPORTS 3 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94926?output=ts
+#EXTINF:-1 tvg-id="beinsports3.tr" tvg-name="b**N SPORTS 3 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports3.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 3
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94927?output=ts
+#EXTINF:-1 tvg-id="beinsports4.tr" tvg-name="b**N SPORTS 4 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports4.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94931?output=ts
+#EXTINF:-1 tvg-id="beinsports4.tr" tvg-name="b**N SPORTS 4 FHD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports4.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94929?output=ts
+#EXTINF:-1 tvg-id="beinsports4.tr" tvg-name="b**N SPORTS 4 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports4.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 4
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/94930?output=ts
+#EXTINF:-1 tvg-id="beinsports5.tr" tvg-name="b**N SPORTS 5 RAW" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 5
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/145828?output=ts
+#EXTINF:-1 tvg-id="" tvg-name="b**N SPORTS 5 HD" tvg-logo="https://www.logolarimiz.com/europa/turkey/beinsports5.png" group-title="ᴛʀ • b**N SPORTS",B N SPORTS 5
+http://app.clubviipxc.com:8080/yaFHjedE/hcGFjgy/265531?output=ts
 #EXTINF:-1 tvg-id="beINSportsMax1.tr" tvg-name="BeIN Sports Max 1 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports Max 1 HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
 #EXTINF:-1 tvg-id="beINSportsMax2.tr" tvg-name="BeIN Sports Max 2 HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" group-title="⚽ SPOR KANALLARI",BeIN Sports Max 2 HD
@@ -293,8 +327,6 @@ https://andro.evrenesoglu101.click/checklist/androstreamliveexn8.m3u8
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SSportPlus.tr" tvg-name="S Sport Plus HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ssport.png" group-title="⚽ SPOR KANALLARI",S Sport Plus HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 tvg-id="SportFishingTV.tr" tvg-name="Sport Fishing TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportfishingtv.png" group-title="⚽ SPOR KANALLARI",Sport Fishing TV HD
-https://streams.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 #EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="Sports TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/sportstv.png" group-title="⚽ SPOR KANALLARI",Sports TV HD
 https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/trtspor.png" group-title="⚽ SPOR KANALLARI",TRT Spor HD
@@ -345,6 +377,9 @@ https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/stre
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:80.0) Gecko/20100101 Firefox/79.0
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/refs/heads/main/streams2/stream_androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC-SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC-SAATİ VP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams3/bein-sports-1.m3u8
 #EXTINF:-1 tvg-id="mac-saati-vp" tvg-name="MAC SAATİ VP" group-title="⚽ SPOR KANALLARI",MAC SAATİ VP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Safari/605.1.15
 https://bc4livecdn1001.shop/601/tracks-v1a1/mono.m3u8
@@ -354,6 +389,9 @@ https://raw.githubusercontent.com/icebu12/turbo-guacamole/refs/heads/main/stream
 #EXTINF:-1 tvg-id="a-spor-hd" tvg-name="A.SPOR HD" group-title="⚽ SPOR KANALLARI",A.SPOR HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/30.0 Chrome/143.0.0.0 Mobile Safari/537.36
 https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
+#EXTINF:-1 tvg-id="bei-nsport2" tvg-name="BEİNSPORT2" group-title="⚽ SPOR KANALLARI",BEİNSPORT2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Mobile Safari/537.36
+https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams3/bein-sports-2.m3u8
 #EXTINF:-1 tvg-id="fox-sports-1" tvg-name="FOX-Sports-1" group-title="⚽ SPOR KANALLARI",FOX-Sports-1
 #EXTVLCOPT:http-user-agent=double_redirect
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
@@ -366,5 +404,3 @@ https://trt.daioncdn.net/trtspor/master.m3u8?app=web
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamliveidm.m3u8
 #EXTINF:-1 tvg-id="sports-tv-hd" tvg-name="Sports TV HD" group-title="⚽ SPOR KANALLARI",Sports TV HD
 https://raw.githubusercontent.com/icebug13/turbo-guacamoled/main/streams2/stream_androstreamlivesptstv.m3u8
-#EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-name="Tivibu Spor (1080p)" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="⚽ SPOR KANALLARI",Tivibu Spor (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
